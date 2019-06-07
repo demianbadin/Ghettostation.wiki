@@ -68,3 +68,45 @@ Going back is done by pressing Enter more than a second.
  * BEARING METHOD: select required bearing reference method
  * BATTERY ALERT: set voltage divider ratio for groundstation low voltage alarm
 * SWITCH SETTINGS: Change setting profile ( from 1 to 4 ) 
+
+## Tracker Usage
+Power Ghettostation and go to "**Start Tracking**"
+GS will first waits for a telemetry link. Once it receive data it will displays few values on the first line:
+ P:    protocol, possible values are MAV, UAVT, LTM, MSP, SPORT
+ SATS: number of sats
+ FIX:  satfix status
+
+**Set Home**<br>
+Bring your plane/quad/whatever near your Ghettostation, and save the Home Position as requested.
+It then will ask to set the bearing. This is the reference to north your antenna tracker point at neutral (in degrees).
+
+**Set heading**<br>
+This step is needed for the Ghettostaiton to know where the north is.
+According to the bearing method you've choosen, it will ask you to:
+ * BEARING_METHOD 1: put your UAV 20m away straight to your antenna orientation. 
+ * BEARING_METHOD 2: manually enter the heading from your smartphone compass.
+ * BEARING_METHOD 3: use compass from the uav. Point it to same direction than your antenna.
+ * BEARING_METHOD 4: use internal compass from the ghettostation
+
+**Fly**<br>
+Once home position & heading are set, Ghettostation starts tracking.
+LCD screen will display some telemetry data on the LCD.
+Latest known GPS position remain displayed here in case of connection loss.
+<br>
+
+$$ PAN / TILT Mechanics
+GhettoStation handles any type of pan/tilt mechanic based on non continuous servos (any normal r/c servos).
+
+To cover 360° with your antenna you can do booth ways:
+
+360° Pan with a 90°(or more) Tilt
+180° Pan with 180° Tilt
+You also totally can have a tracker limited to 180° rotation if you don't plan to fly far behind you. Then only a 180° pan with 90°(or more) tilt is sufficient. GS will always adjust itself according to its mechanic capacity.
+
+I would say 180°/180° system have many advantages:
+
+easier to build
+less mess with wire winding around
+generally can pan reverse faster than 360° pan( it only has to pan reverse 90°, while it also invert the tilt ). 360° pan have to pan reverse 180° an in general uses also reduction => slower
+If you plan to attach lot of thing on the tilt axis (like video Rx & diversity behind the patch antenna) then having a tilt limited to 90° is in general more convenient. 360°/90° also has generally more torque on pan axis because of the reduction.
+
