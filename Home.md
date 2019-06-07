@@ -20,7 +20,15 @@ SPort (SmartPort Frsky telemetry)<br>
 * 2x MG995 Servo (https://www.banggood.com/MG995-High-Torgue-Mental-Gear-Analog-Servo-p-73885.html)
 * 1x XT60 male (https://www.banggood.com/2Pcs-XT60-500V-30A-Male-Female-Bullet-Connectors-Plug-Sockets-p-1257166.html)
 * 3x RCA connector (https://www.banggood.com/4PCS-RCA-Terminals-Audio-Chassis-Panel-Mount-Socket-Connector-p-1069393.html)
+* 1x 100ohm resistor
+* 1x 5V Buzzer
 
 ## 3D printed case
 Download: https://www.thingiverse.com/thing:3676797
 ![](https://github.com/demianbadin/Ghettostation/blob/master/New_case_3D.jpg?raw=true)
+
+Assemble instructions for the tower: https://github.com/demianbadin/Ghettostation/raw/master/Docs/ATrack-05-01-01__Assembly_Procedure_Notes_.pdf
+
+## Wiring
+![](https://github.com/demianbadin/Ghettostation/blob/master/Mega2560-Schematic.png?raw=true)
+
