@@ -38,7 +38,7 @@ Assemble instructions for the tower: https://github.com/demianbadin/Ghettostatio
 3. Optional: Edit Config.h according to your needs
 Read all the comments, to understand what those settings are for.
 4. Compile & upload to your board
-
+5. [Configure Bluetooth modules](https://github.com/demianbadin/Ghettostation/wiki/Configure-Bluetooth-modules)
 ### First Startup
 
 Ghettostation load at startup the latest settings profile loaded.
