@@ -4,4 +4,22 @@
 
 ### Configure MASTER Bluetooth module
 1. Connect RS232 to TTL converter to the Bluetooth module: Tx->Rx / Rx<-Tx / Vcc / Gnd
-2. Open Arduino IDE -> Serial monitor
+2. Open Arduino IDE -> Serial monitor; 9600 bauds
+3. Test an "AT" command. You will see a "OK" as response.
+4. Send the following commands: 
+* AT+NAME=RADIO
+* AT+UART=57600,0,0
+* AT+PSWD=6677
+* AT+ROLE=1
+* AT+CMODE=1
+### Configure SLAVE Bluetooth module
+1. Connect RS232 to TTL converter to the Bluetooth module: Tx->Rx / Rx<-Tx / Vcc / Gnd
+2. Open Arduino IDE -> Serial monitor; 9600 bauds
+3. Test an "AT" command. You will see a "OK" as response.
+4. Send the following commands: 
+* AT+NAME=GHETTO
+* AT+UART=57600,0,0
+* AT+PSWD=6677
+* AT+ROLE=0
+
+NOTE: You can change Master Slave role between tracker and radio.
