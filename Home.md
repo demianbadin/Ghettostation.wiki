@@ -94,7 +94,7 @@ LCD screen will display some telemetry data on the LCD.
 Latest known GPS position remain displayed here in case of connection loss.
 <br>
 
-$$ PAN / TILT Mechanics
+## PAN / TILT Mechanics
 GhettoStation handles any type of pan/tilt mechanic based on non continuous servos (any normal r/c servos).
 
 To cover 360° with your antenna you can do booth ways:
