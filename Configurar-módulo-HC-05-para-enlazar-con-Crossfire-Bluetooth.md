@@ -15,7 +15,8 @@ AT+INQM=0,5,5 Inquire mode - Standard, stop after 5 devices found or after 5 sec
 AT+PSWD=1234 Set PIN.<br>
 AT+INIT Start Serial Port Profile (SPP) ( If Error(17) returned - ignore as profile already loaded)<br>
 AT+INQ Start searching for devices<br>
-A list of devices found will be displayed, one of which is the slave module. The format of the output is<br>
+A list of devices found will be displayed, one of which is the slave module. <br>
+The format of the output is<br>
 +INQ:address,type,signal<br>
 The address of the module is what we need and is in the format 4:3E:9A440B <br>
 NOTE: We need to replace the colons with commas when we use the address with the following commands.<br>
