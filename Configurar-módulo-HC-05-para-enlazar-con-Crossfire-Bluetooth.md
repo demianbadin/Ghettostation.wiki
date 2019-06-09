@@ -24,7 +24,7 @@ If you get more than one device listed and don't know which one is the slave mod
 AT+RNAME? <br>
 e.g. (don't forget to change the colons to commas)<br>
 AT+RNAME? 4,3E,9A440B <br>
-- CROSSFIRE XXXX<br>-
+CROSSFIRE XXXX<br>-
 Once we are happy we have the correct slave address, we need to pair with it, so carry on with the next set of commands:<br>
 AT+PAIR=4,3E,9A440B,10 , The timeout is in seconds and if you need to type in the pin on the slave device you need to give enough time to do this.<br>
 AT+BIND=4,3E,9A440B Set bind address to the slave address<br>
