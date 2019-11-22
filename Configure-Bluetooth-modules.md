@@ -10,7 +10,7 @@
 4. Send the following commands: 
 * AT+NAME=RADIO
 * AT+UART=57600,0,0
-* AT+PSWD=6677
+* AT+PSWD="6677"
 * AT+ROLE=1
 * AT+CMODE=1
 ### Configure SLAVE Bluetooth module
