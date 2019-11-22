@@ -12,7 +12,7 @@ AT+ROLE=1 Set mode to Master<br>
 AT+RESET After changing role, reset is required<br>
 AT+CMODE=0 Allow connection to any address<br>
 AT+INQM=0,5,5 Inquire mode - Standard, stop after 5 devices found or after 5 seconds<br>
-AT+PSWD=1234 Set PIN.<br>
+AT+PSWD="1234" Set PIN.<br>
 AT+INIT Start Serial Port Profile (SPP) ( If Error(17) returned - ignore as profile already loaded)<br>
 AT+INQ Start searching for devices<br>
 A list of devices found will be displayed, one of which is the slave module. <br>
