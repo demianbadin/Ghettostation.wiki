@@ -25,3 +25,8 @@
 * AT+ROLE=0
 
 NOTE: You can change Master Slave role between tracker and radio.
+NOTE2: In some firmwares the AT commands can vary. For example:
+* AT+NAMEradio
+* AT+BAUD7
+* AT+PIN000000
+* AT+ROLE0
